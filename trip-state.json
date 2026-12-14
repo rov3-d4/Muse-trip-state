@@ -40,21 +40,17 @@
   },
   "traffic": [
     {
-      "leg": "agrate",
-      "level": "yellow"
-    },
-    {
       "leg": "sesto",
-      "level": "green"
+      "level": "yellow"
     }
   ],
   "position": {
-    "lat": 45.66681,
-    "lon": 9.68923,
-    "place": "Orio al Serio Aeroporto"
+    "lat": 45.5936,
+    "lon": 9.3617,
+    "place": "Agrate casello A4"
   },
-  "eta_iso": "2026-12-14T17:34:32.938Z",
-  "delay_minutes": 3,
-  "stops_remaining": 2,
-  "next_stop": "Agrate casello A4"
+  "eta_iso": "2026-12-14T17:10:32.938Z",
+  "delay_minutes": 9,
+  "stops_remaining": 1,
+  "next_stop": "Sesto FS"
 }
