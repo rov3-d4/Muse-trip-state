@@ -40,29 +40,21 @@
   },
   "traffic": [
     {
-      "leg": "mano",
+      "leg": "agrate",
       "level": "yellow"
     },
     {
-      "leg": "orio",
-      "level": "green"
-    },
-    {
-      "leg": "agrate",
-      "level": "green"
-    },
-    {
       "leg": "sesto",
-      "level": "red"
+      "level": "green"
     }
   ],
   "position": {
-    "lat": 45.755,
-    "lon": 10.017,
-    "place": "Mano di Sovere"
+    "lat": 45.66681,
+    "lon": 9.68923,
+    "place": "Orio al Serio Aeroporto"
   },
-  "eta_iso": "2026-12-14T18:24:32.938Z",
-  "delay_minutes": 2,
-  "stops_remaining": 3,
-  "next_stop": "Orio al Serio Aeroporto"
+  "eta_iso": "2026-12-14T17:34:32.938Z",
+  "delay_minutes": 3,
+  "stops_remaining": 2,
+  "next_stop": "Agrate casello A4"
 }
