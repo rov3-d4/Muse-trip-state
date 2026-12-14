@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "active": false,
+  "updated_at": "2026-12-14T17:46:00+01:00",
+  "route": null,
+  "position": null,
+  "eta_iso": null,
+  "delay_minutes": null,
+  "stops_remaining": null,
+  "next_stop": null,
+  "traffic": []
+}
