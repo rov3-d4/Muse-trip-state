@@ -1,51 +1,104 @@
 {
   "version": 1,
-  "active": false,
+  "active": true,
   "updated_at": "2026-12-14T16:54:32.938Z",
   "route": {
-    "line": "L351",
-    "from": "Mano di Sovere",
-    "to": "Sesto FS"
+    "line": "M1",
+    "from": "Inganni",
+    "to": "Duomo"
   },
   "stops": [
     {
-      "name": "Mano di Sovere",
-      "lat": 45.755,
-      "lon": 10.017,
-      "eta_iso": "2026-12-14T16:52:32.938Z"
+      "name": "Inganni",
+      "lat": 45.4576,
+      "lon": 9.1223,
+      "eta_iso": "2026-12-14T16:48:32.938Z"
     },
     {
-      "name": "Orio al Serio Aeroporto",
-      "lat": 45.66681,
-      "lon": 9.68923,
-      "eta_iso": "2026-12-14T17:45:32.938Z"
+      "name": "Primaticcio",
+      "lat": 45.4594,
+      "lon": 9.1293,
+      "eta_iso": "2026-12-14T16:50:08.938Z"
     },
     {
-      "name": "Agrate casello A4",
-      "lat": 45.5936,
-      "lon": 9.3617,
-      "eta_iso": "2026-12-14T18:15:32.938Z"
+      "name": "Bande Nere",
+      "lat": 45.4615,
+      "lon": 9.1365,
+      "eta_iso": "2026-12-14T16:51:44.938Z"
     },
     {
-      "name": "Sesto FS",
-      "lat": 45.54217,
-      "lon": 9.23918,
-      "eta_iso": "2026-12-14T18:22:32.938Z"
+      "name": "Gambara",
+      "lat": 45.4649,
+      "lon": 9.143,
+      "eta_iso": "2026-12-14T16:53:20.938Z"
+    },
+    {
+      "name": "De Angeli",
+      "lat": 45.4664,
+      "lon": 9.1496,
+      "eta_iso": "2026-12-14T16:54:56.938Z"
+    },
+    {
+      "name": "Wagner",
+      "lat": 45.468,
+      "lon": 9.1559,
+      "eta_iso": "2026-12-14T16:56:32.938Z"
+    },
+    {
+      "name": "Pagano",
+      "lat": 45.4683,
+      "lon": 9.1611,
+      "eta_iso": "2026-12-14T16:58:08.938Z"
+    },
+    {
+      "name": "Conciliazione",
+      "lat": 45.4675,
+      "lon": 9.1665,
+      "eta_iso": "2026-12-14T16:59:44.938Z"
+    },
+    {
+      "name": "Cadorna FN M1",
+      "lat": 45.4682,
+      "lon": 9.1764,
+      "eta_iso": "2026-12-14T17:01:20.938Z"
+    },
+    {
+      "name": "Cairoli",
+      "lat": 45.4684,
+      "lon": 9.182,
+      "eta_iso": "2026-12-14T17:02:56.938Z"
+    },
+    {
+      "name": "Cordusio",
+      "lat": 45.4655,
+      "lon": 9.1862,
+      "eta_iso": "2026-12-14T17:04:32.938Z"
+    },
+    {
+      "name": "Duomo",
+      "lat": 45.4646,
+      "lon": 9.1896,
+      "eta_iso": "2026-12-14T17:06:08.938Z"
     }
   ],
-  "destination_station": {
-    "name": "Sesto FS",
-    "viaggiatrenoCode": "S01325",
-    "rfiId": 2522
-  },
-  "traffic": [],
+  "destination_station": null,
   "position": {
-    "lat": 45.54217,
-    "lon": 9.23918,
-    "place": "Sesto FS"
+    "lat": 45.4649,
+    "lon": 9.143,
+    "place": "Gambara"
   },
-  "eta_iso": "2026-12-14T16:53:32.938Z",
-  "delay_minutes": 3,
-  "stops_remaining": 0,
-  "next_stop": null
+  "eta_iso": "2026-12-14T17:06:32.938Z",
+  "delay_minutes": 1,
+  "stops_remaining": 8,
+  "next_stop": "De Angeli",
+  "traffic": [
+    {
+      "leg": "Gambara → De Angeli",
+      "level": "yellow"
+    },
+    {
+      "leg": 5,
+      "level": "red"
+    }
+  ]
 }
