@@ -83,22 +83,13 @@
   ],
   "destination_station": null,
   "position": {
-    "lat": 45.4649,
-    "lon": 9.143,
-    "place": "Gambara"
+    "lat": 45.4655,
+    "lon": 9.1862,
+    "place": "Cordusio"
   },
-  "eta_iso": "2026-12-14T17:12:10.173Z",
-  "delay_minutes": 1,
-  "stops_remaining": 8,
-  "next_stop": "De Angeli",
-  "traffic": [
-    {
-      "leg": "Gambara → De Angeli",
-      "level": "yellow"
-    },
-    {
-      "leg": 5,
-      "level": "red"
-    }
-  ]
+  "eta_iso": "2026-12-14T17:02:10.173Z",
+  "delay_minutes": 0,
+  "stops_remaining": 1,
+  "next_stop": "Duomo",
+  "traffic": []
 }
