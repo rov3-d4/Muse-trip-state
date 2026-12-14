@@ -41,16 +41,16 @@
   "traffic": [
     {
       "leg": "sesto",
-      "level": "yellow"
+      "level": "green"
     }
   ],
   "position": {
-    "lat": 45.5936,
-    "lon": 9.3617,
-    "place": "Agrate casello A4"
+    "lat": 45.555,
+    "lon": 9.255,
+    "place": "Verso Sesto FS"
   },
-  "eta_iso": "2026-12-14T17:10:32.938Z",
-  "delay_minutes": 9,
+  "eta_iso": "2026-12-14T16:58:32.938Z",
+  "delay_minutes": 3,
   "stops_remaining": 1,
   "next_stop": "Sesto FS"
 }
