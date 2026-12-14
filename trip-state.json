@@ -251,22 +251,13 @@
   ],
   "destination_station": null,
   "position": {
-    "lat": 45.6279,
-    "lon": 9.8548,
-    "place": "Telgate - via dante (capolinea)"
+    "lat": 45.6685,
+    "lon": 9.9384,
+    "place": "Villongo - Via Italia 42 (Isola)"
   },
-  "eta_iso": "2026-12-14T17:32:10.173Z",
-  "delay_minutes": 4,
-  "stops_remaining": 16,
-  "next_stop": "GRUMELLO V Veneto 53",
-  "traffic": [
-    {
-      "leg": 24,
-      "level": "yellow"
-    },
-    {
-      "leg": 30,
-      "level": "red"
-    }
-  ]
+  "eta_iso": "2026-12-14T17:08:10.173Z",
+  "delay_minutes": 6,
+  "stops_remaining": 1,
+  "next_stop": "Sarnico - Via Suardo (Colorificio)",
+  "traffic": []
 }
