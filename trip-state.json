@@ -1,14 +1,52 @@
 {
   "version": 1,
-  "active": false,
-  "updated_at": "2026-12-15T06:59:04.421276+01:00",
-  "route": null,
-  "position": null,
-  "eta_iso": null,
-  "delay_minutes": null,
-  "stops_remaining": null,
-  "next_stop": null,
-  "traffic": [],
-  "stops": [],
-  "destination_station": null
+  "active": true,
+  "updated_at": "2026-12-15T06:59:24.294823+01:00",
+  "route": {
+    "line": "L351",
+    "from": "Mano di Sovere",
+    "to": "Sesto FS"
+  },
+  "position": {
+    "lat": 45.5936,
+    "lon": 9.3617,
+    "place": "Agrate"
+  },
+  "eta_iso": "2026-12-15T07:11:24.294823+01:00",
+  "delay_minutes": 3,
+  "stops_remaining": 1,
+  "next_stop": "Sesto FS",
+  "traffic": [
+    {
+      "leg": "Agrate-Sesto FS",
+      "level": "green"
+    }
+  ],
+  "stops": [
+    {
+      "name": "Mano di Sovere",
+      "lat": 45.755,
+      "lon": 10.017,
+      "eta_iso": "2026-12-15T05:44:24.294823+01:00"
+    },
+    {
+      "name": "Orio al Serio",
+      "lat": 45.66681,
+      "lon": 9.68923,
+      "eta_iso": "2026-12-15T06:19:24.294823+01:00"
+    },
+    {
+      "name": "Agrate",
+      "lat": 45.5936,
+      "lon": 9.3617,
+      "eta_iso": "2026-12-15T06:59:24.294823+01:00"
+    },
+    {
+      "name": "Sesto FS",
+      "lat": 45.54217,
+      "lon": 9.23918,
+      "eta_iso": "2026-12-15T07:11:24.294823+01:00"
+    }
+  ],
+  "destination_station": "Sesto FS"
 }
